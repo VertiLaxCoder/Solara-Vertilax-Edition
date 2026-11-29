@@ -1,4 +1,4 @@
-# Solara — Vertilax Edition
+# Solara - Vertilax Edition
 
 A patched, **local-only** build of Solara V3. All outbound network access, the auto-updater and the
 background process spawns are disabled. The local `127.0.0.1` bridge between the GUI and the

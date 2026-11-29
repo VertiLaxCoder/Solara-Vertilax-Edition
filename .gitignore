@@ -1,4 +1,4 @@
-# Runtime output written next to the exe — contains Roblox username/userId and local paths
+# Runtime output written next to the exe - contains Roblox username/userId and local paths
 bin/
 autoexec/
 workspace/
